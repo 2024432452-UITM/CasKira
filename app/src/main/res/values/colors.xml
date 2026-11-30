@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Light Blue Primary Palette -->
+    <color name="blue_primary">#0288D1</color>
+    <color name="blue_dark">#01579B</color>
+    <color name="blue_bg">#E1F5FE</color>
+    <color name="blue_surface">#F4FAFE</color>
+    <color name="blue_border">#81D4FA</color>
+
+    <!-- Energetic Yellow Accent -->
+    <color name="yellow_accent">#FBC02D</color>
+    <color name="yellow_soft">#FFF9C4</color>
+    <color name="yellow_dark">#F57F17</color>
+
+    <!-- Neutral & Status -->
+    <color name="white">#FFFFFF</color>
+    <color name="text_main">#0D253F</color>
+    <color name="text_sub">#4A6572</color>
+    <color name="red_delete">#D32F2F</color>
+</resources>
